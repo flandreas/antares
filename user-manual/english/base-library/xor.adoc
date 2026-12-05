@@ -17,7 +17,7 @@ The XOR gate (Exclusive OR) outputs the result of the XOR function of the 1-bit 
 |**0**|0|1|0|X
 |**1**|1|0|1|X
 |**Z**|0|1|0|X
-|**X**|X|X|X|X|X
+|**X**|X|X|X|X
 |===
 
 (Z: Undefined/High impedance, X: Error)

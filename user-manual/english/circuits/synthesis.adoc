@@ -75,6 +75,16 @@ Click button btn:[Create Expressions] to let Antares create the minimized boolea
 
 NOTE: These expressions are not stored in the project file. Every time you change a value in the truth table, or you open a stored truth table, the expressions are cleared and must be recalculated on demand.
 
+=== Karnaugh Maps
+
+The tab "Karnaugh Maps" displays the truth table.
+
+image::user-manual/circuits/karnaugh-map.png[Karnough Map,500,align="center"]
+
+You can click on individual cells to change its value. Use the "Output" drop-down to switch between the Karnaugh map for each output value.
+
+At the bottom of the map, the boolean expression representing the current map is displayed, and its individual terms with a color reference to the areas in the map.
+
 === Creating a Circuit
 
 After having created the minimized expressions, you can press button btn:[Create Circuit..] to let Antares create a circuit that implements these expression. They same can also be achieved using the menu:Context[Create Circuit..] menu on a truth table in the explorer tree.
@@ -89,6 +99,8 @@ Besides the name of the circuit to be created, Antares also lets you choose the 
 - **Lookup Table**: The circuit contains a lookup table for each output (see image below).
 
 image::user-manual/circuits/synthesis-lut-sample.png[Truth Table,700,align="center"]
+
+For combinational circuits, the option "Create test case from truth table" (selected by default) adds a test case (see "Circuit Tests") to the new circuit. The test case is named after the truth table and contains one test vector for every row of the truth table, where "any value" outputs are written as `X`. This lets you re-check the circuit against the truth table after you have modified it.
 
 [[chapter-boolean-expressions]]
 == Boolean Expressions

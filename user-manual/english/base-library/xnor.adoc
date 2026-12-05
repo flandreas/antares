@@ -18,7 +18,7 @@ The XNOR (Exclusive NOR) outputs the result of the XNOR function of the 1-bit si
 |**0**|1|0|1|X
 |**1**|0|1|0|X
 |**Z**|1|0|1|X
-|**X**|X|X|X|X|X
+|**X**|X|X|X|X
 |===
 
 (Z: Undefined/High impedance, X: Error)

@@ -159,7 +159,7 @@ These components are contained in the built-in library "Standard".
 * 2x 2-2 Multiplexer
 
 === Counter
-
+* image:user-manual/base-library/counter.svg[Counter] link:{{site.basedir}}/user-manual/english/base-library/counter[Counter]
 * Sync. Forward Counter 3 Bit
 * Sync. BCD Counter 4 Bit
 * Frequency Divider 1:16

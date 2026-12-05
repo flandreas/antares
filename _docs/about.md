@@ -65,13 +65,15 @@ The ultimate goal of Antares is to facilitate interactive textbooks with active 
   - Circuit generation from minimized expressions
   - Circuit analysis
   - Circuit test cases
-  - VHDL export
+  - VHDL and Verilog export
   - Analog circuits with electrical current and voltage
   - Image component, image buttons
   - Global tunnels overview
   - Non-volatile RAM (optionally)
   - Finite state machines (FSM) incl. circuit generation
   - Create a poster with all circuits in your project
+  - Interactive Karnaugh diagram
+  - Import/export Logisim memory files
 - **Simulation**
   - Simulation of individual propagation delays
   - Signal flow animation
@@ -80,6 +82,7 @@ The ultimate goal of Antares is to facilitate interactive textbooks with active 
   - Single-step simulation
   - Oscilloscope
   - Current flow animation in analog circuits
+  - Export waveform (.vcd) files from oscilloscope
 - **Explanations**
   - Internationalization: Custom texts are translatable to all supported user languages
   - Programmable scenarios for displaying dynamic explanations during simulation
